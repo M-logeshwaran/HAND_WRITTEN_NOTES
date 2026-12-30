@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" aria-label="HAND_WRITTEN_NOTES Complete Knowledge Map">
+  <defs>
+    <pattern id="lg" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="474" rx="16" fill="#190918" stroke="#334155" stroke-width="1"/>
+  <rect width="960" height="474" rx="16" fill="url(#lg)"/>
+  <circle cx="44" cy="34" r="5" fill="#ec4899">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="60" y="38.5" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#e2e8f0">HAND_WRITTEN_NOTES Complete Knowledge Map</text>
+  <text x="926" y="38" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748b">SYSTEM ARCHITECTURE</text>
+  
+  <g>
+    <rect x="34" y="66" width="892" height="104" rx="14" fill="#ec4899" fill-opacity="0.06" stroke="#ec4899" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="50" y="87" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#ec4899">ROOT ARCHIVE (39 MARKDOWN NOTES + 5 HANDWRITTEN PDFS)</text>
+  </g>
+  <g>
+    <rect x="50.0" y="97" width="860.0" height="59" rx="10" fill="#111827" stroke="#ec4899" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="480.0" y="122" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">HAND_WRITTEN_NOTES</text>
+    <text x="480.0" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">Self-learned programming reference library</text>
+  </g>
+  <g>
+    <line x1="480.0" y1="172.0" x2="480.0" y2="202.0" stroke="#ec4899" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="480.0,202.0 475.5,196.0 484.5,196.0" fill="#ec4899"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.0s" repeatCount="indefinite" path="M 480.0 172.0 L 480.0 202.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="34" y="204" width="892" height="104" rx="14" fill="#a78bfa" fill-opacity="0.06" stroke="#a78bfa" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="50" y="225" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#a78bfa">CORE LANGUAGES &amp; DATABASE TRACKS</text>
+  </g>
+  <g>
+    <rect x="50.0" y="235" width="204.5" height="59" rx="10" fill="#111827" stroke="#a78bfa" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="152.2" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">CPP/</text>
+    <text x="152.2" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">10 MD + 1 PDF</text>
+  </g>
+  <g>
+    <rect x="268.5" y="235" width="204.5" height="59" rx="10" fill="#111827" stroke="#a78bfa" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.55s" repeatCount="indefinite"/>
+    </rect>
+    <text x="370.8" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">PYTHON/</text>
+    <text x="370.8" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">10 MD + 1 PDF</text>
+  </g>
+  <g>
+    <rect x="487.0" y="235" width="204.5" height="59" rx="10" fill="#111827" stroke="#a78bfa" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+    </rect>
+    <text x="589.2" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">MYSQL_BASIC/</text>
+    <text x="589.2" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">6 MD + 1 PDF</text>
+  </g>
+  <g>
+    <rect x="705.5" y="235" width="204.5" height="59" rx="10" fill="#111827" stroke="#a78bfa" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.85s" repeatCount="indefinite"/>
+    </rect>
+    <text x="807.8" y="260" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#f8fafc">HTML_&amp;_CSS (BASIC)/</text>
+    <text x="807.8" y="279" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.2" fill="#94a3b8">7 MD + 1 PDF</text>
+  </g>
+  <g>
+    <line x1="240.0" y1="310.0" x2="240.0" y2="340.0" stroke="#ec4899" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="240.0,340.0 235.5,334.0 244.5,334.0" fill="#ec4899"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.45s" repeatCount="indefinite" path="M 240.0 310.0 L 240.0 340.0"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="480.0" y1="310.0" x2="480.0" y2="340.0" stroke="#ec4899" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="480.0,340.0 475.5,334.0 484.5,334.0" fill="#ec4899"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.65s" repeatCount="indefinite" path="M 480.0 310.0 L 480.0 340.0"/>
+    </circle>
+  </g>
+  <g>
+    <line x1="720.0" y1="310.0" x2="720.0" y2="340.0" stroke="#ec4899" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="720.0,340.0 715.5,334.0 724.5,334.0" fill="#ec4899"/>
+    <circle r="3.2" fill="#34d399">
+      <animateMotion dur="1.5s" begin="0.85s" repeatCount="indefinite" path="M 720.0 310.0 L 720.0 340.0"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="34" y="342" width="892" height="104" rx="14" fill="#ec4899" fill-opacity="0.06" stroke="#ec4899" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="50" y="363" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#ec4899">PYTHON DATA SCIENCE EXTENSION</text>
+  </g>
+  <g>
+    <rect x="50.0" y="373" width="860.0" height="59" rx="10" fill="#111827" stroke="#ec4899" stroke-opacity="0.58" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.92;0.42" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="480.0" y="398" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#f8fafc">PYTHON/PACKAGES/NUMPY_&amp;_PANDAS/</text>
+    <text x="480.0" y="417" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.0" fill="#94a3b8">3 NumPy MD + 3 Pandas MD + Handwritten PDF</text>
+  </g>
+</svg>

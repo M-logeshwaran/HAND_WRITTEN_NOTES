@@ -34,20 +34,9 @@
 
 ## 2. Knowledge Architecture
 
-```mermaid
-flowchart TD
-    ROOT["HAND_WRITTEN_NOTES (39 MD + 5 PDFs)"]
-    ROOT --> CPP["CPP/
-10 Markdown Notes + 1 PDF"]
-    ROOT --> PY["PYTHON/
-10 Markdown Notes + 1 PDF"]
-    PY --> NP["PACKAGES/NUMPY_&_PANDAS/
-6 Markdown Notes + 1 PDF"]
-    ROOT --> SQL["MYSQL_BASIC/
-6 Markdown Notes + 1 PDF"]
-    ROOT --> WEB["HTML_&_CSS ( BASIC )/
-7 Markdown Notes + 1 PDF"]
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="HAND_WRITTEN_NOTES Knowledge Architecture" width="100%" />
+</p>
 
 ---
 

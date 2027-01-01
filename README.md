@@ -38,7 +38,7 @@ git clone https://github.com/M-logeshwaran/HAND_WRITTEN_NOTES.git
 cd HAND_WRITTEN_NOTES
 ```
 
-> **Note:** The full repo is ~79 MB because of the 5 scanned handwritten PDFs. To browse quickly without downloading PDFs, just click any **`MARK_DOWN/`** chapter right on GitHub!
+> **Note:** A full clone takes about 170 MB because of the 5 scanned PDFs. To save data, open a single PDF or read the Markdown chapters on GitHub.
 
 ---
 
@@ -93,7 +93,6 @@ HAND_WRITTEN_NOTES/
 
 - **Fast exam revision:** Skim the **Markdown chapters** first to search keywords (`Ctrl+F`), then flip to the **handwritten PDF** for visual sketches and highlighted summaries.
 - **Pair with practice:** Combine `CPP/` notes with [`LEET_CODE`](https://github.com/M-logeshwaran/LEET_CODE), `PYTHON/` with [`PYTHON_WORK`](https://github.com/M-logeshwaran/PYTHON_WORK), and `HTML_&_CSS ( BASIC )/` with [`HTML_CSS_WORK`](https://github.com/M-logeshwaran/HTML_CSS_WORK)!
-- **Spot a small typo?** Fork and send a PR — e.g., `CPP/MARK_DOWN/03_operators_and_ype_conversion.md` is missing the `t` in `type` (kept as-is to preserve existing links).
 
 ---
 

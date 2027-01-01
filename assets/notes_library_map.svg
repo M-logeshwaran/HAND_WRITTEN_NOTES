@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 225" width="1120" height="225" role="img" aria-label="Study library subjects shelf diagram">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1120" height="225" rx="16" fill="#0f1720" stroke="#334155" stroke-width="1.4"/>
+  <text x="28" y="34" class="t" font-size="18" font-weight="700" fill="#fef3c7">5 Complete Study Volumes (PDF + Markdown Chapters)</text>
+
+  <g transform="translate(26, 56)" font-family="Cascadia Code, Consolas, monospace">
+    <rect width="202" height="142" rx="12" fill="#102238" stroke="#60a5fa" stroke-width="1.4"/>
+    <text x="16" y="28" font-size="12" fill="#93c5fd" font-weight="700">CPP/</text>
+    <text x="16" y="54" font-size="11.5" fill="#fff">C++ Fundamentals</text>
+    <text x="16" y="76" font-size="10.5" fill="#bfdbfe">• 10 MD chapters</text>
+    <text x="16" y="94" font-size="10.5" fill="#bfdbfe">• 22.1 MB PDF</text>
+    <text x="16" y="122" font-size="10" fill="#60a5fa">OOP • Pointers</text>
+
+    <g transform="translate(216,0)"><rect width="202" height="142" rx="12" fill="#0f2826" stroke="#2dd4bf" stroke-width="1.4"/>
+    <text x="16" y="28" font-size="12" fill="#5eead4" font-weight="700">PYTHON/</text>
+    <text x="16" y="54" font-size="11.5" fill="#fff">Core Python</text>
+    <text x="16" y="76" font-size="10.5" fill="#ccfbf1">• 10 MD chapters</text>
+    <text x="16" y="94" font-size="10.5" fill="#ccfbf1">• 24.6 MB PDF</text>
+    <text x="16" y="122" font-size="10" fill="#2dd4bf">Files • Pickle • OOP</text></g>
+
+    <g transform="translate(432,0)"><rect width="202" height="142" rx="12" fill="#1e1b33" stroke="#a78bfa" stroke-width="1.4"/>
+    <text x="16" y="28" font-size="11.5" fill="#c4b5fd" font-weight="700">NUMPY &amp; PANDAS</text>
+    <text x="16" y="54" font-size="11.5" fill="#fff">Data Packages</text>
+    <text x="16" y="76" font-size="10.5" fill="#ede9fe">• 6 MD chapters</text>
+    <text x="16" y="94" font-size="10.5" fill="#ede9fe">• 13.0 MB PDF</text>
+    <text x="16" y="122" font-size="10" fill="#a78bfa">Arrays • DataFrames</text></g>
+
+    <g transform="translate(648,0)"><rect width="202" height="142" rx="12" fill="#241e0e" stroke="#fbbf24" stroke-width="1.4"/>
+    <text x="16" y="28" font-size="12" fill="#fde68a" font-weight="700">MYSQL_BASIC/</text>
+    <text x="16" y="54" font-size="11.5" fill="#fff">SQL &amp; Databases</text>
+    <text x="16" y="76" font-size="10.5" fill="#fef3c7">• 6 MD chapters</text>
+    <text x="16" y="94" font-size="10.5" fill="#fef3c7">• 13.9 MB PDF</text>
+    <text x="16" y="122" font-size="10" fill="#fbbf24">Joins • Python link</text></g>
+
+    <g transform="translate(864,0)"><rect width="204" height="142" rx="12" fill="#2a151e" stroke="#f472b6" stroke-width="1.4"/>
+    <text x="16" y="28" font-size="11.5" fill="#f9a8d4" font-weight="700">HTML &amp; CSS</text>
+    <text x="16" y="54" font-size="11.5" fill="#fff">Web Basics</text>
+    <text x="16" y="76" font-size="10.5" fill="#fce7f3">• 7 MD chapters</text>
+    <text x="16" y="94" font-size="10.5" fill="#fce7f3">• 17.4 MB PDF</text>
+    <text x="16" y="122" font-size="10" fill="#f472b6">Flexbox • Animations</text></g>
+  </g>
+</svg>

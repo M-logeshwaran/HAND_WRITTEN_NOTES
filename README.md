@@ -1,105 +1,100 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="HAND_WRITTEN_NOTES Animated Banner" width="100%" />
-</p>
+<div align="center">
 
-# HAND_WRITTEN_NOTES
-## Self-Learned Programming Study Archive (Markdown + Handwritten PDFs)
+<img src="./assets/notes_hero.svg" alt="HAND_WRITTEN_NOTES Animated Banner" width="100%" />
 
-[![Markdown Notes](https://img.shields.io/badge/Markdown_Notes-39_Files-EC4899.svg?style=flat-square)](#4-complete-subject-by-subject-inventory)
-[![PDFs](https://img.shields.io/badge/Handwritten_PDFs-5_Volumes-8B5CF6.svg?style=flat-square)](#4-complete-subject-by-subject-inventory)
-[![Tracks](https://img.shields.io/badge/Tracks-C++_%7C_Python_%7C_MySQL_%7C_Web-38BDF8.svg?style=flat-square)](#2-knowledge-architecture)
+# 📚 HAND_WRITTEN_NOTES
 
----
+**Personal handwritten PDF notebooks paired with clean, searchable Markdown chapters for fast study and exam revision.**
 
-## Table of Contents
-1. [Executive Summary](#1-executive-summary)
-2. [Knowledge Architecture](#2-knowledge-architecture)
-3. [Repository Structure](#3-repository-structure)
-4. [Complete Subject-by-Subject Inventory](#4-complete-subject-by-subject-inventory)
-5. [Folder-Level Documentation](#5-folder-level-documentation)
-6. [How to Study Effectively with This Repo](#6-how-to-study-effectively-with-this-repo)
-7. [Status & License](#7-status--license)
+[![PDF Books](https://img.shields.io/badge/Handwritten%20PDFs-5%20%28~91%20MB%29-fbbf24?style=for-the-badge)](#-subjects-at-a-glance)
+[![Markdown](https://img.shields.io/badge/Markdown%20Chapters-39-2dd4bf?style=for-the-badge)](#-subjects-at-a-glance)
+[![Subjects](https://img.shields.io/badge/Subjects-5-60a5fa?style=for-the-badge)](#-subjects-at-a-glance)
+
+[Quick Start](#-quick-start) • [Subjects](#-subjects-at-a-glance) • [Reading Order](#-suggested-reading-order) • [Repository Map](#-repository-map) • [Study Tips](#-how-to-use-these-notes)
+
+</div>
 
 ---
 
-## 1. Executive Summary
+## What is this?
+A personal digital study library covering **5 core programming subjects**. Every subject includes **two formats**:
+- **Handwritten PDF (`~13–25 MB`)**: scanned full notebook pages for visual learners and offline printing.
+- **Markdown chapters (`.md`)**: clean, fast-loading, searchable notes you can read right on GitHub on any phone or laptop.
 
-**HAND_WRITTEN_NOTES** is a curated personal knowledge base containing **39 structured Markdown study guides** paired with **5 original handwritten PDF notebooks**. Every topic was written, organized, and verified while learning programming from scratch across **C++**, **Python**, **NumPy & Pandas**, **MySQL**, and **HTML & CSS**.
-
-<p align="center">
-  <img src="./assets/architecture.svg" alt="HAND_WRITTEN_NOTES Knowledge Flow" width="100%" />
-</p>
-
----
-
-## 2. Knowledge Architecture
-
-<p align="center">
-  <img src="./assets/system_architecture.svg" alt="HAND_WRITTEN_NOTES Knowledge Architecture" width="100%" />
-</p>
+## Which subject do I need?
+- I want **C++ (basics → pointers & OOP)** → [open `CPP/`](./CPP/README.md) (`10` chapters + `22.1 MB` PDF)
+- I want **Python (basics → files, pickle & OOP)** → [open `PYTHON/`](./PYTHON/README.md) (`10` chapters + `24.6 MB` PDF)
+- I want **NumPy & Pandas** → [open `PYTHON/PACKAGES/NUMPY_&_PANDAS/`](<./PYTHON/PACKAGES/NUMPY_&_PANDAS/README.md>) (`6` chapters + `13.0 MB` PDF)
+- I want **MySQL & Python DB link** → [open `MYSQL_BASIC/`](./MYSQL_BASIC/README.md) (`6` chapters + `13.9 MB` PDF)
+- I want **HTML & CSS (flexbox & animations)** → [open `HTML_&_CSS ( BASIC )/`](<./HTML_&_CSS ( BASIC )/README.md>) (`7` chapters + `17.4 MB` PDF)
 
 ---
 
-## 3. Repository Structure
+## ⚡ Quick Start
+
+### Get the notes offline
+```bash
+git clone https://github.com/M-logeshwaran/HAND_WRITTEN_NOTES.git
+cd HAND_WRITTEN_NOTES
+```
+
+> **Note:** The full repo is ~79 MB because of the 5 scanned handwritten PDFs. To browse quickly without downloading PDFs, just click any **`MARK_DOWN/`** chapter right on GitHub!
+
+---
+
+## 📖 Subjects at a Glance
+
+<img src="./assets/notes_library_map.svg" alt="Study Library Subjects Diagram" width="100%" />
+
+| Subject | Markdown Chapters | Handwritten PDF | Key Topics |
+| :--- | :---: | :---: | :--- |
+| [**`CPP/`**](./CPP/README.md) | `10` | `22.1 MB` | I/O, data types, operators, loops, arrays, functions, pointers, structs, OOP, exceptions |
+| [**`PYTHON/`**](./PYTHON/README.md) | `10` | `24.6 MB` | Tokens, control flow, strings, collections, functions, modules, CSV/pickle files, OOP |
+| [**`PYTHON/PACKAGES/NUMPY_&_PANDAS/`**](<./PYTHON/PACKAGES/NUMPY_&_PANDAS/README.md>) | `6` | `13.0 MB` | NumPy arrays/linalg/stats + Pandas Series/DataFrames/groupby/merge |
+| [**`MYSQL_BASIC/`**](./MYSQL_BASIC/README.md) | `6` | `13.9 MB` | DBMS fundamentals, types/constraints, DDL/DML, joins, GROUP BY, MySQL + Python |
+| [**`HTML_&_CSS ( BASIC )/`**](<./HTML_&_CSS ( BASIC )/README.md>) | `7` | `17.4 MB` | HTML structure, links/images, tables/lists, forms/media, CSS selectors, Flexbox, animations |
+
+---
+
+## 🧭 Suggested Reading Order
+
+<img src="./assets/notes_learning_path.svg" alt="Suggested Beginner Reading Order" width="100%" />
+
+---
+
+## 📂 Repository Map
 
 ```text
 HAND_WRITTEN_NOTES/
-├── README.md                                  # Master study index (this file)
-├── assets/
-│   ├── banner.svg                             # Animated hero banner
-│   └── architecture.svg                       # Animated knowledge map
-├── CPP/
-│   ├── README.md                              # C++ track guide
-│   ├── HAND_WRITTEN_PDF/C++_Hand_Written_Notes.pdf
-│   └── MARK_DOWN/ (01 .. 10)
-├── PYTHON/
-│   ├── README.md                              # Python track guide
-│   ├── HAND_WRITTEN_PDF/PYTHON_HAND_WRITTEN_NOTES.pdf
-│   ├── MARK_DOWN/ (01 .. 10)
-│   └── PACKAGES/NUMPY_&_PANDAS/
-│       ├── README.md                          # NumPy & Pandas track guide
-│       ├── HAND_WRITTEN_NOTES/NUMPY_PANDAS_HAND_WRITTEN_NOTES.pdf
-│       └── MARKDOWN/ (6 notes)
-├── MYSQL_BASIC/
-│   ├── README.md                              # MySQL track guide
-│   ├── HAND_WRITTEN_NOTES/MYSQL_( BASIC )_Hand_Written_Notes.pdf
-│   └── MARK_DOWN/ (01 .. 06)
-└── HTML_&_CSS ( BASIC )/
-    ├── README.md                              # HTML & CSS track guide
-    ├── HAND_WRITTEN_NOTES/HTML_&_CSS_HAND_WRITTEN_NOTES.pdf
-    └── MARK_DOWN/ (01 .. 07)
+├── README.md                                  ← You are here
+├── LICENSE                                    ← MIT License
+├── assets/                                    ← 3 fresh animated SVGs ([README](./assets/README.md))
+├── CPP/                                       ← C++ notebook & 10 chapters ([README](./CPP/README.md))
+│   ├── HAND_WRITTEN_PDF/                      ← 22.1 MB PDF
+│   └── MARK_DOWN/                             ← 10 .md chapters
+├── PYTHON/                                    ← Python notebook & 10 chapters ([README](./PYTHON/README.md))
+│   ├── HAND_WRITTEN_PDF/                      ← 24.6 MB PDF
+│   ├── MARK_DOWN/                             ← 10 .md chapters
+│   └── PACKAGES/                              ← Python libraries ([README](./PYTHON/PACKAGES/README.md))
+│       └── NUMPY_&_PANDAS/                    ← NumPy & Pandas ([README](<./PYTHON/PACKAGES/NUMPY_&_PANDAS/README.md>))
+│           ├── HAND_WRITTEN_NOTES/            ← 13.0 MB PDF
+│           └── MARKDOWN/                      ← 6 .md chapters
+├── MYSQL_BASIC/                               ← MySQL notebook & 6 chapters ([README](./MYSQL_BASIC/README.md))
+│   ├── HAND_WRITTEN_NOTES/                    ← 13.9 MB PDF
+│   └── MARK_DOWN/                             ← 6 .md chapters
+└── HTML_&_CSS ( BASIC )/                      ← HTML/CSS notebook & 7 chapters ([README](<./HTML_&_CSS ( BASIC )/README.md>))
+    ├── HAND_WRITTEN_NOTES/                    ← 17.4 MB PDF
+    └── MARK_DOWN/                             ← 7 .md chapters
 ```
 
 ---
 
-## 4. Complete Subject-by-Subject Inventory
+## 🔧 How to Use These Notes
 
-| Subject Folder | Markdown Files | Handwritten PDF | Topics Covered |
-| :--- | :---: | :---: | :--- |
-| [`CPP/`](./CPP/README.md) | 10 | `C++_Hand_Written_Notes.pdf` | Program I/O, data types, operators, loops, arrays/strings, functions, pointers/dynamic memory, structs/enums, OOP, exceptions |
-| [`PYTHON/`](./PYTHON/README.md) | 10 | `PYTHON_HAND_WRITTEN_NOTES.pdf` | Tokens, control flow, strings, lists/tuples/dicts, functions/scope, modules, CSV file handling, pickle binary files, exceptions, OOP |
-| [`PYTHON/PACKAGES/NUMPY_&_PANDAS/`](./PYTHON/PACKAGES/NUMPY_&_PANDAS/README.md) | 6 | `NUMPY_PANDAS_HAND_WRITTEN_NOTES.pdf` | NumPy arrays, ops, linear algebra & stats; Pandas Series/DataFrames, handling, groupby, merge & file I/O |
-| [`MYSQL_BASIC/`](./MYSQL_BASIC/README.md) | 6 | `MYSQL_( BASIC )_Hand_Written_Notes.pdf` | DB fundamentals, types/constraints, DDL & DML, queries & joins, aggregates/GROUP BY, MySQL with Python |
-| [`HTML_&_CSS ( BASIC )/`](./HTML_&_CSS%20(%20BASIC%20)/README.md) | 7 | `HTML_&_CSS_HAND_WRITTEN_NOTES.pdf` | HTML structure, text/links/images, tables/lists/iframes, forms/media, CSS selectors, Flexbox, animations & media queries |
+- **Fast exam revision:** Skim the **Markdown chapters** first to search keywords (`Ctrl+F`), then flip to the **handwritten PDF** for visual sketches and highlighted summaries.
+- **Pair with practice:** Combine `CPP/` notes with [`LEET_CODE`](https://github.com/M-logeshwaran/LEET_CODE), `PYTHON/` with [`PYTHON_WORK`](https://github.com/M-logeshwaran/PYTHON_WORK), and `HTML_&_CSS ( BASIC )/` with [`HTML_CSS_WORK`](https://github.com/M-logeshwaran/HTML_CSS_WORK)!
+- **Spot a small typo?** Fork and send a PR — e.g., `CPP/MARK_DOWN/03_operators_and_ype_conversion.md` is missing the `t` in `type` (kept as-is to preserve existing links).
 
 ---
 
-## 5. Folder-Level Documentation
-- [`CPP/README.md`](./CPP/README.md)
-- [`PYTHON/README.md`](./PYTHON/README.md)
-- [`PYTHON/PACKAGES/NUMPY_&_PANDAS/README.md`](./PYTHON/PACKAGES/NUMPY_&_PANDAS/README.md)
-- [`MYSQL_BASIC/README.md`](./MYSQL_BASIC/README.md)
-- [`HTML_&_CSS ( BASIC )/README.md`](./HTML_&_CSS%20(%20BASIC%20)/README.md)
-
----
-
-## 6. How to Study Effectively with This Repo
-1. Open the **Markdown notes** for fast scanning, code snippets, and searchable revision.
-2. Open the matching **handwritten PDF** for visual diagrams and classroom-style flowcharts.
-3. Follow the numbered sequence (`01_` → `10_`) inside each track.
-
----
-
-## 7. Status & License
-> [!NOTE]
-> Personal learning notes authored and maintained by **M-logeshwaran**.
+Released under the [MIT License](./LICENSE).

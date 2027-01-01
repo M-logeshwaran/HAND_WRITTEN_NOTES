@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 165" width="1120" height="165" role="img" aria-label="Recommended beginner reading path">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1120" height="165" rx="16" fill="#0f1720" stroke="#334155" stroke-width="1.4"/>
+  <text x="28" y="34" class="t" font-size="17" font-weight="700" fill="#ccfbf1">Suggested Beginner Reading Order</text>
+  <line x1="90" y1="98" x2="1030" y2="98" stroke="#334155" stroke-width="4"/>
+  <circle cy="98" r="6" fill="#fde68a"><animate attributeName="cx" values="90;1030" dur="4.2s" repeatCount="indefinite"/></circle>
+
+  <g transform="translate(26, 66)" font-family="Cascadia Code, Consolas, monospace" font-size="12">
+    <rect width="194" height="64" rx="10" fill="#0f2826" stroke="#2dd4bf"/><text x="97" y="28" text-anchor="middle" fill="#5eead4" font-weight="700">1. PYTHON</text><text x="97" y="48" text-anchor="middle" fill="#ccfbf1" font-size="10.5">10 chapters</text>
+    <g transform="translate(218,0)"><rect width="194" height="64" rx="10" fill="#1e1b33" stroke="#a78bfa"/><text x="97" y="28" text-anchor="middle" fill="#c4b5fd" font-weight="700">2. NUMPY &amp; PANDAS</text><text x="97" y="48" text-anchor="middle" fill="#ede9fe" font-size="10.5">6 chapters</text></g>
+    <g transform="translate(436,0)"><rect width="194" height="64" rx="10" fill="#241e0e" stroke="#fbbf24"/><text x="97" y="28" text-anchor="middle" fill="#fde68a" font-weight="700">3. MYSQL_BASIC</text><text x="97" y="48" text-anchor="middle" fill="#fef3c7" font-size="10.5">6 chapters</text></g>
+    <g transform="translate(654,0)"><rect width="194" height="64" rx="10" fill="#102238" stroke="#60a5fa"/><text x="97" y="28" text-anchor="middle" fill="#93c5fd" font-weight="700">4. C++ (CPP)</text><text x="97" y="48" text-anchor="middle" fill="#dbeafe" font-size="10.5">10 chapters</text></g>
+    <g transform="translate(872,0)"><rect width="194" height="64" rx="10" fill="#2a151e" stroke="#f472b6"/><text x="97" y="28" text-anchor="middle" fill="#f9a8d4" font-weight="700">5. HTML &amp; CSS</text><text x="97" y="48" text-anchor="middle" fill="#fce7f3" font-size="10.5">7 chapters</text></g>
+  </g>
+</svg>

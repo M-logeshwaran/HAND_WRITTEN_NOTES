@@ -1,14 +1,10 @@
-# HTML & CSS (Basic) Notes
+# 🌐 `HTML_&_CSS ( BASIC )/` — Web Development Basics
 
-- **Handwritten PDF**: [`HAND_WRITTEN_NOTES/HTML_&_CSS_HAND_WRITTEN_NOTES.pdf`](./HAND_WRITTEN_NOTES/HTML_&_CSS_HAND_WRITTEN_NOTES.pdf)
-- **Structured Markdown Notes** (7 files):
+> **Navigation:** [← Repository Root](<../README.md>)
 
-| # | File |
-| :---: | :--- |
-| `01` | [01_html_basics_structure.md](./MARK_DOWN/01_html_basics_structure.md) |
-| `02` | [02_html_text_links_images.md](./MARK_DOWN/02_html_text_links_images.md) |
-| `03` | [03_html_tables_lists_iframe.md](./MARK_DOWN/03_html_tables_lists_iframe.md) |
-| `04` | [04_html_forms_and_media.md](./MARK_DOWN/04_html_forms_and_media.md) |
-| `05` | [05_css_basics_selectors.md](./MARK_DOWN/05_css_basics_selectors.md) |
-| `06` | [06_css_layout_flexbox.md](./MARK_DOWN/06_css_layout_flexbox.md) |
-| `07` | [07_css_animation_and_media.md](./MARK_DOWN/07_css_animation_and_media.md) |
+Beginner-friendly HTML5 & CSS3 notes in both **handwritten PDF (`17.4 MB`)** and **7 searchable Markdown chapters**.
+
+| Folder | Contents |
+| :--- | :--- |
+| [`HAND_WRITTEN_NOTES/`](./HAND_WRITTEN_NOTES/README.md) | `HTML_&_CSS_HAND_WRITTEN_NOTES.pdf` (`17.4 MB`) |
+| [`MARK_DOWN/`](./MARK_DOWN/README.md) | 7 chapters: structure, links, tables, forms, selectors, Flexbox & animations |

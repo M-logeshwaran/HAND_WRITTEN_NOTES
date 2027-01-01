@@ -1,13 +1,10 @@
-# NumPy & Pandas Notes
+# 📊 `PYTHON/PACKAGES/NUMPY_&_PANDAS/` — Data Science Notes
 
-- **Handwritten PDF**: [`HAND_WRITTEN_NOTES/NUMPY_PANDAS_HAND_WRITTEN_NOTES.pdf`](./HAND_WRITTEN_NOTES/NUMPY_PANDAS_HAND_WRITTEN_NOTES.pdf)
-- **Structured Markdown Notes** (6 files):
+> **Navigation:** [← Repository Root](<../../../README.md>) • [← PACKAGES/](<../README.md>)
 
-| # | File |
-| :---: | :--- |
-| `01` | [01_numpy_basics_and_array_creation.md](./MARKDOWN/01_numpy_basics_and_array_creation.md) |
-| `02` | [01_pandas_basics_and_data_structures.md](./MARKDOWN/01_pandas_basics_and_data_structures.md) |
-| `03` | [02_numpy_operations_and_manipulation.md](./MARKDOWN/02_numpy_operations_and_manipulation.md) |
-| `04` | [02_pandas_operations_and_data_handling.md](./MARKDOWN/02_pandas_operations_and_data_handling.md) |
-| `05` | [03_numpy_statistical_and_linear_algebra.md](./MARKDOWN/03_numpy_statistical_and_linear_algebra.md) |
-| `06` | [03_pandas_groupby_merge_and_file_handling.md](./MARKDOWN/03_pandas_groupby_merge_and_file_handling.md) |
+Focused **NumPy** (arrays, operations, stats & linear algebra) and **Pandas** (Series/DataFrames, handling data, groupby, merge & file I/O) study notes.
+
+| Folder | Contents |
+| :--- | :--- |
+| [`HAND_WRITTEN_NOTES/`](./HAND_WRITTEN_NOTES/README.md) | `NUMPY_PANDAS_HAND_WRITTEN_NOTES.pdf` (`13.0 MB`) |
+| [`MARKDOWN/`](./MARKDOWN/README.md) | 6 chapters (3 NumPy + 3 Pandas) |

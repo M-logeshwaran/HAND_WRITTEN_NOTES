@@ -1,13 +1,10 @@
-# MySQL Notes
+# 🗄 `MYSQL_BASIC/` — SQL & Database Fundamentals
 
-- **Handwritten PDF**: [`HAND_WRITTEN_NOTES/MYSQL_( BASIC )_Hand_Written_Notes.pdf`](./HAND_WRITTEN_NOTES/MYSQL_( BASIC )_Hand_Written_Notes.pdf)
-- **Structured Markdown Notes** (6 files):
+> **Navigation:** [← Repository Root](<../README.md>)
 
-| # | File |
-| :---: | :--- |
-| `01` | [01_database_fundamentals.md](./MARK_DOWN/01_database_fundamentals.md) |
-| `02` | [02_mysql_datatypes_and_constraints.md](./MARK_DOWN/02_mysql_datatypes_and_constraints.md) |
-| `03` | [03_ddl_and_dml_commands.md](./MARK_DOWN/03_ddl_and_dml_commands.md) |
-| `04` | [04_queries_and_joins.md](./MARK_DOWN/04_queries_and_joins.md) |
-| `05` | [05_aggregate_groupby_and_advanced.md](./MARK_DOWN/05_aggregate_groupby_and_advanced.md) |
-| `06` | [06_mysql_with_python.md](./MARK_DOWN/06_mysql_with_python.md) |
+Hands-on MySQL study notes in both **handwritten PDF (`13.9 MB`)** and **6 searchable Markdown chapters**, including connecting **MySQL with Python**.
+
+| Folder | Contents |
+| :--- | :--- |
+| [`HAND_WRITTEN_NOTES/`](./HAND_WRITTEN_NOTES/README.md) | `MYSQL_( BASIC )_Hand_Written_Notes.pdf` (`13.9 MB`) |
+| [`MARK_DOWN/`](./MARK_DOWN/README.md) | 6 chapters: DB basics, data types, DDL/DML, joins, GROUP BY & Python link |
